@@ -1,9 +1,9 @@
 # Welcome!
 
-My name is Skye, and I make things. Some of the things I've made are hosted here. Two notable projects:
-- [SOC Homelab](https://github.com/astralikskye/soc-homelab) - write-ups for blue-team homelab work I do. See how threats work and detect them.
-- [FINAR](https://github.com/astraliskye/finar) - full-stack, real-time multiplayer Gomoku. Hosted in prod [here](https://finar.skyegibney.com/)
+My name is Skye, and I make things. Some of the things I've made are hosted here.
 
-## About me
+Currently moving into InfoSec work. Current project is my [soc-homelab](https://github.com/astraliskye/soc-homelab), a home lab where I practice detection engineering.
 
-I have extensive schooling in computer science and a lust for finding out how things work.
+Background: Master of Computer Science (2026) + 2 years as a Lead IT Technician. A lust for finding out how thigs work.
+
+Reach me on [LinkedIn](https://linkedin.com/in/skye-gibney).
